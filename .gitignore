@@ -1,0 +1,45 @@
+﻿# Common
+.git/
+*.tmp
+*.bak
+*.log
+*.cache
+*.swp
+*.user
+*.suo
+*.ncb
+*.aps
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.sbr
+*.ipdb
+*.iobj
+
+# IDE & tools
+.vs/
+.idea/
+*.VC.db
+*.VC.VC.opendb
+
+# Visual Studio
+Debug/
+Release/
+x64/
+x86/
+[Bb]uild/
+ipch/
+*.tlog
+*.lastbuildstate
+*.log
+[Bb]in/
+[Oo]bj/
+*.opendb
+*.dbmdl
+*.jfm

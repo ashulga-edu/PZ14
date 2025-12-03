@@ -1,0 +1,50 @@
+[
+    {
+        "first_name": "Іван",
+        "id": 1,
+        "last_name": "Петренко",
+        "position": "Системний адміністратор"
+    },
+    {
+        "first_name": "Олена",
+        "id": 2,
+        "last_name": "Шульга",
+        "position": "Бухгалтер"
+    },
+    {
+        "first_name": "Антон",
+        "id": 3,
+        "last_name": "Коваль",
+        "position": "Розробник C++"
+    },
+    {
+        "first_name": "Марія",
+        "id": 4,
+        "last_name": "Іваненко",
+        "position": "Спеціаліст служби підтримки"
+    },
+    {
+        "first_name": "Дмитро",
+        "id": 5,
+        "last_name": "Сидоренко",
+        "position": "DevOps-інженер"
+    },
+    {
+        "first_name": "Юлія",
+        "id": 6,
+        "last_name": "Мельник",
+        "position": "Тестувальник (QA)"
+    },
+    {
+        "first_name": "Сергій",
+        "id": 7,
+        "last_name": "Гнатюк",
+        "position": "Адміністратор баз даних"
+    },
+    {
+        "first_name": "Василь",
+        "id": 8,
+        "last_name": "Пупов",
+        "position": "Бухгалтер"
+    }
+]
